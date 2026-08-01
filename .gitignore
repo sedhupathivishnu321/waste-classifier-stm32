@@ -1,0 +1,21 @@
+# Datasets (downloaded/generated, not committed to git)
+datasets/raw/*
+!datasets/raw/.gitkeep
+datasets/processed/*
+!datasets/processed/.gitkeep
+
+# Checkpoints / exports (large binaries, regenerate via scripts)
+checkpoints/*
+!checkpoints/.gitkeep
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+*.egg-info/
+
+# OS / editor
+.DS_Store
+.vscode/
+.idea/
